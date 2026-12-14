@@ -1,0 +1,14 @@
+{
+  "name": "lunheng-debate",
+  "version": "0.1.0",
+  "private": true,
+  "description": "结构化辩论场：双方按五步检查论述中的问题（高保真交互原型）",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  }
+}
